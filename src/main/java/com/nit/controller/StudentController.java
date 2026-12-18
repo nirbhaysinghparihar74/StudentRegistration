@@ -34,7 +34,7 @@ public class StudentController {
 		model.addAttribute("courselist",
 				Arrays.asList("Java full stack", "Python full stack", ".net full stack", "Data science"));
 
-		model.addAttribute("timinglist", Arrays.asList("Morning", "afternoon", "evening"));
+		model.addAttribute("timinglist", Arrays.asList("Morning", "afternoon", "evening","night"));
 
 		model.addAttribute("student", new StudentBinding());
 
